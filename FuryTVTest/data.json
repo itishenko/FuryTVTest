@@ -1,0 +1,9 @@
+{
+  "id": "home_electric_nights",
+  "title": "Electric Nights",
+  "items": [
+    { "id": "tron-legacy", "name": "Tron Legacy", "image": "tron.jpg" },
+    { "id": "blade-runner-2049", "name": "Blade Runner 2049", "image": "blade.jpg" },
+    { "id": "drive-2011", "name": "Drive", "image": "drive.jpg" }
+  ]
+}
